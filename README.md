@@ -76,8 +76,8 @@ Cocok buat yang mau pengalaman nonton yang bersih, dark mode, dan mobile-friendl
 ## 📂 Struktur File
 
 N4F5U-TV/
-├── index.html      # Main application
-├── preview.jpg     # Screenshot preview
+├── index.html
+├── preview.jpg
 └── README.md
 
 ---
