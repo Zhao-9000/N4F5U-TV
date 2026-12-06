@@ -88,10 +88,13 @@ N4F5U-TV/
 git clone https://github.com/Zhao-9000/N4F5U-TV.git
 cd N4F5U-TV
 
-## API
+---
+
+## 📡 API
 
 Menggunakan EPorner Public API
 **👉🏻 https://www.eporner.com/api/v2/video/search/
 
+---
+
 Made by Zhao-9000 🔥
-NafsuTV — Selamat dan Menikmati ngocoknya teman-teman.
