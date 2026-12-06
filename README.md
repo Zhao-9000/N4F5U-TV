@@ -87,13 +87,18 @@ N4F5U-TV/
 ```bash
 git clone https://github.com/Zhao-9000/N4F5U-TV.git
 cd N4F5U-TV
+```
+
+Buka index.html langsung di browser atau pakai Live Server.
+Tidak perlu install dependency.
 
 ---
 
 ## 📡 API
 
 Menggunakan EPorner Public API
-**👉🏻 https://www.eporner.com/api/v2/video/search/
+
+**👉🏻[https://www.eporner.com/api/v2/video/search/](https://www.eporner.com/api/v2/video/search/)**
 
 ---
 
